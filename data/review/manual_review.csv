@@ -88,6 +88,7 @@ R-d003276e90,address_not_parsed,low,open,EA-202607-97ea072b2b,2026-07,,no street
 R-ecfc41be95,empty_bullets_dropped,low,open,,2018-09,,1 stray bullet glyph(s) with no text were dropped,,,,,2026-09-21T01:40:27+00:00
 R-59a8d5a2c9,empty_bullets_dropped,low,open,,2023-10,,1 stray bullet glyph(s) with no text were dropped,,,,,2026-09-21T01:40:27+00:00
 R-0e3108ec78,index_label_conflict,low,open,,2021-01,,index label 'Enforcement Action Bulletin: January 2020' disagrees with the filename month; filename used (confirm against the PDF's own header),,,,,2026-09-21T01:40:27+00:00
+R-e74ecfa63f,index_label_conflict,low,open,,2026-10,,index label 'Enforcement Action Bulletin: December 2026' disagrees with the filename month; filename used (confirm against the PDF's own header),,,,,2026-12-15T06:46:10+00:00
 R-6f4afaa86d,truncated_source_entry,low,open,EA-202211-3cdf2936da,2022-11,,entry is very short / cut off in the source PDF; kept as published,,data/raw/dob_bulletins/2022/11.pdf,5,$.,2026-09-21T01:40:27+00:00
 R-f7d1e3adbc,truncated_source_entry,low,open,EA-202211-3cdf2936da-2,2022-11,,entry is very short / cut off in the source PDF; kept as published,,data/raw/dob_bulletins/2022/11.pdf,5,$,2026-09-21T01:40:27+00:00
 R-25ee710352,truncated_source_entry,low,open,EA-202310-5b8e03e378,2023-10,,entry is very short / cut off in the source PDF; kept as published,,data/raw/dob_bulletins/2023/10.pdf,3,DOB inspectors,2026-09-21T01:40:27+00:00
